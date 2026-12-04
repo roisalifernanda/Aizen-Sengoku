@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #F5F7EE;
+  --color-surface: #FFFFFF;
+  --color-accent: #C8F135;
+  --color-text-main: #111111;
+  --color-text-muted: #5B6155;
+  --color-line: #111111;
+  --color-online: #22C55E;
+  --color-error: #DC2626;
+  --color-success: #16A34A;
+
+  --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Card Capsule Style */
+.card-capsule {
+  background-color: #FFFFFF;
+  border: 2px solid #111111;
+  border-radius: 24px;
+  box-shadow: 4px 4px 0 #111111;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-capsule:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 #111111;
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #C8F135;
+  color: #111111;
+  font-weight: 700;
+  border: 2px solid #111111;
+  border-radius: 9999px;
+  padding: 0.625rem 1.5rem;
+  box-shadow: 3px 3px 0 #111111;
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+  min-height: 44px;
+  text-decoration: none;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #111111;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #FFFFFF;
+  color: #111111;
+  font-weight: 600;
+  border: 2px solid #111111;
+  border-radius: 9999px;
+  padding: 0.625rem 1.5rem;
+  box-shadow: 3px 3px 0 #111111;
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+  min-height: 44px;
+  text-decoration: none;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #111111;
+}
+
+/* Highlight badge/word */
+.highlight-lime {
+  background-color: #C8F135;
+  color: #111111;
+  padding: 0 0.35em;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+/* Focus outline */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid #111111 !important;
+  outline-offset: 2px !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F7EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #111111;
+  border-radius: 4px;
+}

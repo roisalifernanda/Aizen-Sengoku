@@ -1,0 +1,18 @@
+:root {
+  --color-bg: #F5F7EE;
+  --color-surface: #FFFFFF;
+  --color-accent: #C8F135;
+  --color-text: #111111;
+  --color-text-muted: #5B6155;
+  --color-line: #111111;
+  --color-online: #22C55E;
+  --color-error: #DC2626;
+  --color-success: #16A34A;
+
+  --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --shadow-hard: 4px 4px 0 #111111;
+  --shadow-hard-sm: 2px 2px 0 #111111;
+  --shadow-hard-lg: 6px 6px 0 #111111;
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="8" width="56" height="48" rx="24" fill="#C8F135" stroke="#111111" stroke-width="4"/>
+  <rect x="12" y="14" width="40" height="36" rx="18" fill="#111111"/>
+  <text x="32" y="39" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="20" font-weight="800" fill="#C8F135" text-anchor="middle" letter-spacing="1">AS</text>
+</svg>
