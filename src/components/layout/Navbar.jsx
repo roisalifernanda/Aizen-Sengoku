@@ -24,11 +24,11 @@ export default function Navbar({ onNotify }) {
           className="flex items-center gap-3 group focus-visible:outline-none"
           aria-label="Kembali ke Beranda"
         >
-          <div className="bg-[#111111] text-[#C8F135] px-3.5 py-1.5 rounded-full border-2 border-[#111111] shadow-[2px_2px_0_#111111] group-hover:translate-x-[-1px] group-hover:translate-y-[-1px] group-hover:shadow-[3px_3px_0_#111111] transition-all">
-            <span className="font-extrabold text-lg tracking-wider font-heading">
-              AS
-            </span>
-          </div>
+          <img
+            src={profile.logo}
+            alt={`Logo ${profile.brand}`}
+            className="w-10 h-10 object-contain group-hover:-translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+          />
           <span className="font-extrabold text-xl tracking-tight text-[#111111]">
             {profile.brand}
           </span>

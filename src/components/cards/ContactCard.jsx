@@ -3,7 +3,7 @@ import Button from '../ui/Button'
 import { profile } from '../../data/profile'
 import { useCopy } from '../../hooks/useCopy'
 import { Mail, Copy, Check, MapPin, MessageSquare } from 'lucide-react'
-import { FaGithub, FaLinkedin } from 'react-icons/fa6'
+import { FaGithub } from 'react-icons/fa6'
 
 export default function ContactCard({ onNotify }) {
   const { copied, copyToClipboard } = useCopy(onNotify)
@@ -75,17 +75,6 @@ export default function ContactCard({ onNotify }) {
               icon={FaGithub}
             >
               GitHub
-            </Button>
-          )}
-          {contacts.linkedin && (
-            <Button
-              href={contacts.linkedin}
-              target="_blank"
-              variant="secondary"
-              size="sm"
-              icon={FaLinkedin}
-            >
-              LinkedIn
             </Button>
           )}
           {contacts.whatsapp && (

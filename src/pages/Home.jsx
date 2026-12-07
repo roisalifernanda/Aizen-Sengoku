@@ -8,6 +8,7 @@ import PulseDot from '../components/feedback/PulseDot'
 import ToolCard from '../components/cards/ToolCard'
 import ProjectCard from '../components/cards/ProjectCard'
 import Reveal from '../components/shared/Reveal'
+import ScrambleText from '../components/shared/ScrambleText'
 import Doodle from '../components/shared/Doodle'
 import Seo from '../components/shared/Seo'
 import { useCvDownload } from '../hooks/useCvDownload'
@@ -42,7 +43,7 @@ export default function Home({ onNotify }) {
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#111111] leading-[1.1] mb-6">
                   Halo, saya <span className="underline decoration-wavy decoration-[#C8F135]">{profile.fullName}</span>,{' '}
                   <span className="relative inline-block bg-[#C8F135] text-[#111111] px-3 py-1 rounded-2xl border-2 border-[#111111] shadow-[4px_4px_0_#111111] rotate-[-1deg] mt-1 sm:mt-0">
-                    {profile.role}
+                    <ScrambleText text={profile.role} />
                   </span>
                 </h1>
               </Reveal>

@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { profile } from '../../data/profile'
 
 export default function PageLoader() {
   const [isVisible, setIsVisible] = useState(() => {
@@ -34,15 +35,15 @@ export default function PageLoader() {
         isFading ? 'opacity-0 pointer-events-none' : 'opacity-100'
       }`}
     >
-      {/* Brand AS in black capsule */}
-      <div className="bg-[#111111] text-[#C8F135] border-3 border-[#111111] px-8 py-4 rounded-full shadow-[6px_6px_0_#111111] mb-6 animate-bounce">
-        <span className="font-extrabold text-3xl sm:text-4xl tracking-wider font-heading">
-          AS
-        </span>
-      </div>
+      {/* Brand Logo */}
+      <img
+        src={profile.logo}
+        alt={`Logo ${profile.brand}`}
+        className="w-20 h-20 object-contain mb-6 animate-bounce"
+      />
 
       <div className="text-center font-bold text-sm tracking-widest uppercase text-[#111111] mb-4">
-        AizenSengoku
+        {profile.brand}
       </div>
 
       {/* Progress fill bar */}
