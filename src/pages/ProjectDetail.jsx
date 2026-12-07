@@ -214,7 +214,7 @@ export default function ProjectDetail() {
                   {stack?.database?.length > 0 && (
                     <div>
                       <span className="text-xs font-bold text-[#5B6155] uppercase tracking-wider block mb-2">
-                        Database & Cache
+                        Database
                       </span>
                       <div className="flex flex-wrap gap-2">
                         {stack.database.map((t, idx) => (

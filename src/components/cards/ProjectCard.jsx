@@ -18,12 +18,12 @@ export default function ProjectCard({ project }) {
     backend: 'Backend',
   }
 
-  // Combine stack items to display up to 3 badges
+  // Combine all stack items (frontend, backend, database)
   const stackList = [
     ...(stack?.frontend || []),
     ...(stack?.backend || []),
     ...(stack?.database || []),
-  ].slice(0, 3)
+  ]
 
   return (
     <Card hoverEffect className="p-5 flex flex-col justify-between h-full group">

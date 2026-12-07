@@ -1,24 +1,35 @@
 export const experience = [
   {
     kind: "magang", // magang | proyek
-    title: "[Fullstack Developer Intern]",
-    place: "[PT Inovasi Teknologi Nusantara]",
-    period: "[Jan 2024 - Jun 2024]",
+    title: "Programmer Frontend dan Backend",
+    place: "Seven Inc, Yogyakarta",
+    period: "Jul 2025 - Sep 2025",
     points: [
-      "[Mengembangkan antarmuka pengguna responsif menggunakan React.js dan Tailwind CSS, meningkatkan kecepatan load sebesar 25%]",
-      "[Merancang dan mengimplementasikan 15+ endpoint REST API dengan Node.js dan Express untuk pengelolaan data pengguna]",
-      "[Berkolaborasi aktif dalam sprint harian, perancangan basis data PostgreSQL, dan code review menggunakan Git & GitHub]",
+      "Membangun website company profile dinamis dengan antarmuka publik dan admin memakai Laravel 12, React, dan Tailwind CSS, mencakup 6 modul CRUD (About, News, Bisnis Kami, Internship, Lowongan Kerja, Kontak) dan seleksi pelamar 3 tahap dengan pesan otomatis lewat WhatsApp (Fonnte).",
+      "Membuat API login dan signup berbasis JWT dengan 5 pengamanan: hash password bcrypt, batas login gagal, masa berlaku token, validasi role di backend, dan cookie HttpOnly.",
+      "Menguji halaman lowongan dengan 200 data dummy pelamar dalam 1 hari, lalu menambahkan cache untuk mengatasi database yang berat dan queue untuk memperbaiki export PDF.",
     ],
   },
   {
     kind: "proyek",
-    title: "[Freelance Web Developer]",
-    place: "[Klien Independen / Proyek Lepas]",
-    period: "[Jul 2024 - Saat Ini]",
+    title: "Anggrek Laundry",
+    place: "",
+    period: "Nov 2026 - Sekarang",
     points: [
-      "[Membangun 5+ website klien mulai dari landing page interaktif hingga aplikasi web fungsional]",
-      "[Memastikan optimasi SEO teknis, waktu muat cepat, dan standar aksesibilitas web terpenuhi]",
-      "[Menyediakan panduan penggunaan sistem dan pemeliharaan teknis paska peluncuran produk]",
+      "Membuat website agar pelanggan bisa memesan atau menghubungi laundry tanpa datang ke toko.",
+      "Memakai React JavaScript dan Tailwind CSS, dikerjakan sendiri dari desain sampai deploy di Vercel.",
+      "Menambahkan kalkulator harga per kg, tabel tarif layanan Reguler dan Ekspres, serta halaman Frequently Asked Questions (FAQ) seputar proses cucian agar pelanggan tahu biaya dan alur sebelum order.",
+    ],
+  },
+  {
+    kind: "proyek",
+    title: "Website Portfolio Aizen Sengoku",
+    place: "",
+    period: "Okt 2025 - Sekarang",
+    points: [
+      "Menampilkan profil profesional, latar belakang pendidikan, dan keterampilan teknis sebagai Fullstack Developer.",
+      "Mendokumentasikan 4 sampai 5 proyek website dan aplikasi, lengkap dengan deskripsi, fitur, kontribusi, dan teknologi yang digunakan.",
+      "Menyediakan sertifikasi, tautan GitHub, dan kontak agar recruiter bisa melihat hasil kerja dan menghubungi langsung.",
     ],
   },
 ];

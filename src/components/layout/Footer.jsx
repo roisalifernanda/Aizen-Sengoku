@@ -1,8 +1,7 @@
 import { Link } from 'react-router-dom'
 import { navigation } from '../../data/navigation'
 import { profile } from '../../data/profile'
-import { Mail } from 'lucide-react'
-import { FaGithub, FaLinkedin } from 'react-icons/fa6'
+import { FaGithub, FaWhatsapp, FaInstagram } from 'react-icons/fa6'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -13,11 +12,11 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-8 pb-8 border-b-2 border-[#111111]/10">
           {/* Brand Logo */}
           <div className="flex items-center gap-3">
-            <div className="bg-[#111111] text-[#C8F135] px-3 py-1 rounded-full border-2 border-[#111111] shadow-[2px_2px_0_#111111]">
-              <span className="font-extrabold text-base tracking-wider font-heading">
-                AS
-              </span>
-            </div>
+            <img
+              src={profile.logo}
+              alt={`Logo ${profile.brand}`}
+              className="w-10 h-10 object-contain"
+            />
             <div>
               <span className="font-extrabold text-lg tracking-tight text-[#111111] block">
                 {profile.brand}
@@ -54,24 +53,26 @@ export default function Footer() {
                 <FaGithub className="w-5 h-5" />
               </a>
             )}
-            {profile.contacts.linkedin && (
+            {profile.contacts.whatsapp && (
               <a
-                href={profile.contacts.linkedin}
+                href={profile.contacts.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LinkedIn"
+                aria-label="WhatsApp"
                 className="w-10 h-10 rounded-full border-2 border-[#111111] bg-[#F5F7EE] flex items-center justify-center text-[#111111] shadow-[2px_2px_0_#111111] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[1px_1px_0_#111111] transition-all"
               >
-                <FaLinkedin className="w-5 h-5" />
+                <FaWhatsapp className="w-5 h-5" />
               </a>
             )}
-            {profile.contacts.email && (
+            {profile.contacts.instagram && (
               <a
-                href={`mailto:${profile.contacts.email}`}
-                aria-label="Email"
+                href={profile.contacts.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
                 className="w-10 h-10 rounded-full border-2 border-[#111111] bg-[#F5F7EE] flex items-center justify-center text-[#111111] shadow-[2px_2px_0_#111111] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[1px_1px_0_#111111] transition-all"
               >
-                <Mail className="w-5 h-5" />
+                <FaInstagram className="w-5 h-5" />
               </a>
             )}
           </div>

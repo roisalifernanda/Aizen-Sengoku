@@ -6,15 +6,18 @@ export const tools = [
   { name: "Tailwind CSS", group: "frontend", desc: "Utility-first styling framework", icon: "SiTailwindcss" },
   { name: "HTML5 & CSS3", group: "frontend", desc: "Struktur semantik & tata letak web", icon: "SiHtml5" },
   { name: "Next.js", group: "frontend", desc: "React Framework untuk fullstack & SSR", icon: "SiNextdotjs" },
+  { name: "Vue.js", group: "frontend", desc: "Framework progresif untuk antarmuka web", icon: "SiVuedotjs" },
   
   // Backend
-  { name: "Node.js", group: "backend", desc: "Runtime JavaScript sisi server berkecepatan tinggi", icon: "SiNodedotjs" },
-  { name: "Express.js", group: "backend", desc: "Framework backend minimalis & fleksibel", icon: "SiExpress" },
-  { name: "RESTful API", group: "backend", desc: "Arsitektur komunikasi data antarmuka", icon: "SiPostman" },
+  { name: "Python", group: "backend", desc: "Bahasa pemrograman backend serbaguna", icon: "SiPython" },
+  { name: "Flask", group: "backend", desc: "Micro-framework web Python yang ringan", icon: "SiFlask" },
 
-  // Database & Tools
-  { name: "PostgreSQL", group: "database-tools", desc: "Sistem basis data relasional andal", icon: "SiPostgresql" },
-  { name: "MySQL", group: "database-tools", desc: "RDBMS standar industri", icon: "SiMysql" },
-  { name: "Git & GitHub", group: "database-tools", desc: "Version control & kolaborasi repositori", icon: "SiGithub" },
-  { name: "Vite", group: "database-tools", desc: "Frontend tooling modern kilat", icon: "SiVite" },
+  // Database
+  { name: "MySQL", group: "database", desc: "RDBMS standar industri", icon: "SiMysql" },
+  { name: "MongoDB", group: "database", desc: "Database NoSQL berbasis dokumen fleksibel", icon: "SiMongodb" },
+
+  // Tools
+  { name: "Git & GitHub", group: "tools", desc: "Version control & kolaborasi repositori", icon: "SiGithub" },
+  { name: "Vite", group: "tools", desc: "Frontend tooling modern kilat", icon: "SiVite" },
+  { name: "Postman", group: "tools", desc: "Pengujian & dokumentasi endpoint API", icon: "SiPostman" },
 ];
